@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://www.cars.com/shopping/results/?stock_type=used&keyword=2022+Tesla+Model+Y+California+used",
+    "status": "timeout",
+    "rows": 0
+  },
+  {
+    "url": "https://www.cargurus.com/Cars/inventorylisting/viewDetailsFilterViewInventoryListing.action?query=2022+Tesla+Model+Y+California+used",
+    "status": "timeout",
+    "rows": 0
+  },
+  {
+    "url": "https://www.autotrader.com/cars-for-sale/all-cars?keywordPhrases=2022+Tesla+Model+Y+California+used",
+    "status": "timeout",
+    "rows": 0
+  },
+  {
+    "url": "https://www.carmax.com/cars?search=2022+Tesla+Model+Y+California+used",
+    "status": "timeout",
+    "rows": 0
+  }
+]

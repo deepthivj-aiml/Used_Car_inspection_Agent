@@ -1,0 +1,10 @@
+{
+  "strict_rows": 16,
+  "web_rows": 8,
+  "merged_rows": 24,
+  "scored_rows": 24,
+  "source_counts": {
+    "Autotrader": 16,
+    "duckduckgo": 8
+  }
+}

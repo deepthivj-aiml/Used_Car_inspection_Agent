@@ -1,0 +1,9 @@
+source,url,title,year,make,model,trim,asking_price,mileage,vin,exterior_color,interior_color,engine,transmission,drivetrain,fuel_type,mpg,stock_type,seller_name,seller_address,phone_number,features,image_urls,thumbnail_url
+Tesla,https://tesla.com/listing/tesla-3840449287473513793,,2022,Tesla,Model Y,,31500,28000,,,,,,,,,,,,,,['https://example.com/tesla-1.jpg'],
+Tesla,https://tesla.com/listing/tesla-2802654720799526033,,2022,Tesla,Model Y,,33800,46000,,,,,,,,,,,,,,['https://example.com/tesla-2.jpg'],
+Carvana,https://carvana.com/listing/carvana-1936820711025218179,,2022,Tesla,Model Y,,34500,31000,,,,,,,,,,,,,,['https://example.com/carvana-1.jpg'],
+Carvana,https://carvana.com/listing/carvana-703179533460884422,,2022,Tesla,Model Y,,32200,52000,,,,,,,,,,,,,,['https://example.com/carvana-2.jpg'],
+CarMax,https://carmax.com/listing/carmax-3079327798072699094,,2022,Tesla,Model Y,,33900,38000,,,,,,,,,,,,,,['https://example.com/carmax-1.jpg'],
+AutoTrader,https://autotrader.com/listing/autotrader-2261305991092971773,,2022,Tesla,Model Y,,32900,24000,,,,,,,,,,,,,,['https://example.com/autotrader-1.jpg'],
+Facebook Marketplace,https://facebookmarketplace.com/listing/facebook marketplace-3899392057647993695,,2022,Tesla,Model Y,,29900,44000,,,,,,,,,,,,,,['https://example.com/facebook-1.jpg'],
+eBay Motors,https://ebaymotors.com/listing/ebay motors-4979233499464194319,,2022,Tesla,Model Y,,31800,56000,,,,,,,,,,,,,,['https://example.com/ebay-1.jpg'],

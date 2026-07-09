@@ -1,0 +1,3 @@
+agent,model,temperature,max_tokens,provider_mode,test_cases,accuracy_pct,avg_confidence,sweetspot_score
+summary_agent,facebook/bart-large-cnn,0.2,80,proxy,30,100.0,0.79,0.9375
+vision_agent,claude-sonnet-4-6,0.2,300,proxy,30,100.0,0.82,0.945

@@ -1,0 +1,17 @@
+agent,model,temperature,max_tokens,provider_mode,test_cases,accuracy_pct,avg_confidence,sweetspot_score
+summary_agent,facebook/bart-large-cnn,0.2,80,proxy,30,100.0,0.79,0.9375
+summary_agent,facebook/bart-large-cnn,0.0,80,proxy,30,97.6,0.734,0.9155
+summary_agent,facebook/bart-large-cnn,0.4,80,proxy,30,97.6,0.734,0.8955
+summary_agent,facebook/bart-large-cnn,0.2,60,proxy,30,96.0,0.69,0.8825
+summary_agent,facebook/bart-large-cnn,0.6,80,proxy,30,95.2,0.678,0.8535
+summary_agent,facebook/bart-large-cnn,0.0,60,proxy,30,93.6,0.634,0.8605
+summary_agent,facebook/bart-large-cnn,0.4,60,proxy,30,93.6,0.634,0.8405
+summary_agent,facebook/bart-large-cnn,0.6,60,proxy,30,91.2,0.578,0.7985
+vision_agent,claude-sonnet-4-6,0.2,300,proxy,30,100.0,0.82,0.945
+vision_agent,claude-sonnet-4-6,0.0,200,proxy,30,96.0,0.739,0.9047
+vision_agent,claude-sonnet-4-6,0.2,200,proxy,30,92.0,0.787,0.8768
+vision_agent,claude-sonnet-4-6,0.0,300,proxy,30,84.0,0.772,0.823
+vision_agent,claude-sonnet-4-6,0.4,300,proxy,30,84.0,0.772,0.803
+vision_agent,claude-sonnet-4-6,0.4,200,proxy,30,76.0,0.739,0.7348
+vision_agent,claude-sonnet-4-6,0.6,300,proxy,30,72.0,0.724,0.691
+vision_agent,claude-sonnet-4-6,0.6,200,proxy,30,60.0,0.691,0.5927

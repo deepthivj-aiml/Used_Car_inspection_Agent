@@ -1,0 +1,481 @@
+case_id,agent,model,temperature,max_tokens,expected,predicted,accuracy,confidence,provider_mode,provider_active
+summary-01,summary_agent,facebook/bart-large-cnn,0.0,60,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.0,60,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.0,60,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.0,60,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.0,60,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.0,60,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.0,60,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.0,60,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.0,60,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.0,60,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.0,60,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.0,60,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.0,60,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.0,60,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.0,60,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.0,60,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.0,60,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.0,60,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.0,60,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.0,60,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.0,60,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.0,60,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.0,60,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.0,60,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.0,60,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.0,60,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.0,60,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.0,60,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.0,60,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.0,60,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.0,80,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.0,80,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.0,80,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.0,80,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.0,80,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.0,80,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.0,80,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.0,80,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.0,80,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.0,80,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.0,80,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.0,80,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.0,80,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.0,80,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.0,80,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.0,80,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.0,80,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.0,80,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.0,80,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.0,80,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.0,80,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.0,80,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.0,80,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.0,80,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.0,80,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.0,80,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.0,80,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.0,80,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.0,80,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.0,80,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.2,60,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.2,60,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.2,60,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.2,60,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.2,60,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.2,60,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.2,60,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.2,60,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.2,60,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.2,60,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.2,60,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.2,60,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.2,60,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.2,60,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.2,60,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.2,60,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.2,60,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.2,60,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.2,60,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.2,60,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.2,60,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.2,60,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.2,60,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.2,60,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.2,60,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.2,60,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.2,60,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.2,60,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.2,60,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.2,60,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.96,0.69,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.2,80,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.2,80,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.2,80,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.2,80,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.2,80,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.2,80,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.2,80,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.2,80,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.2,80,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.2,80,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.2,80,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.2,80,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.2,80,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.2,80,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.2,80,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.2,80,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.2,80,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.2,80,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.2,80,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.2,80,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.2,80,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.2,80,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.2,80,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.2,80,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.2,80,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.2,80,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.2,80,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.2,80,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.2,80,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.2,80,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,1.0,0.79,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.4,60,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.4,60,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.4,60,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.4,60,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.4,60,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.4,60,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.4,60,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.4,60,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.4,60,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.4,60,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.4,60,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.4,60,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.4,60,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.4,60,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.4,60,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.4,60,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.4,60,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.4,60,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.4,60,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.4,60,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.4,60,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.4,60,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.4,60,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.4,60,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.4,60,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.4,60,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.4,60,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.4,60,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.4,60,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.4,60,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.936,0.634,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.4,80,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.4,80,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.4,80,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.4,80,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.4,80,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.4,80,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.4,80,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.4,80,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.4,80,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.4,80,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.4,80,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.4,80,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.4,80,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.4,80,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.4,80,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.4,80,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.4,80,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.4,80,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.4,80,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.4,80,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.4,80,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.4,80,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.4,80,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.4,80,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.4,80,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.4,80,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.4,80,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.4,80,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.4,80,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.4,80,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.976,0.734,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.6,60,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.6,60,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.6,60,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.6,60,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.6,60,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.6,60,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.6,60,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.6,60,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.6,60,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.6,60,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.6,60,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.6,60,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.6,60,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.6,60,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.6,60,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.6,60,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.6,60,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.6,60,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.6,60,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.6,60,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.6,60,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.6,60,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.6,60,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.6,60,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.6,60,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.6,60,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.6,60,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.6,60,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.6,60,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.6,60,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.912,0.578,proxy,False
+summary-01,summary_agent,facebook/bart-large-cnn,0.6,80,"tesla, model 3, california, 22000, clean",Used 2019 Tesla Model 3 available in California. Asking price $22000. Mileage 18000 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-02,summary_agent,facebook/bart-large-cnn,0.6,80,"rivian, model y, texas, 22650, minor",Used 2020 Rivian Model Y available in Texas. Asking price $22650. Mileage 19700 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-03,summary_agent,facebook/bart-large-cnn,0.6,80,"chevrolet, r1t, nevada, 23300, one-owner",Used 2021 Chevrolet R1T available in Nevada. Asking price $23300. Mileage 21400 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-04,summary_agent,facebook/bart-large-cnn,0.6,80,"hyundai, bolt euv, arizona, 23950, dealer",Used 2022 Hyundai Bolt EUV available in Arizona. Asking price $23950. Mileage 23100 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-05,summary_agent,facebook/bart-large-cnn,0.6,80,"kia, ioniq 5, colorado, 24600, low",Used 2023 Kia Ioniq 5 available in Colorado. Asking price $24600. Mileage 24800 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-06,summary_agent,facebook/bart-large-cnn,0.6,80,"tesla, ev6, florida, 25250, fresh",Used 2024 Tesla EV6 available in Florida. Asking price $25250. Mileage 26500 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-07,summary_agent,facebook/bart-large-cnn,0.6,80,"rivian, model 3, california, 25900, clean",Used 2019 Rivian Model 3 available in California. Asking price $25900. Mileage 28200 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-08,summary_agent,facebook/bart-large-cnn,0.6,80,"chevrolet, model y, texas, 26550, minor",Used 2020 Chevrolet Model Y available in Texas. Asking price $26550. Mileage 29900 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-09,summary_agent,facebook/bart-large-cnn,0.6,80,"hyundai, r1t, nevada, 27200, one-owner",Used 2021 Hyundai R1T available in Nevada. Asking price $27200. Mileage 31600 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-10,summary_agent,facebook/bart-large-cnn,0.6,80,"kia, bolt euv, arizona, 27850, dealer",Used 2022 Kia Bolt EUV available in Arizona. Asking price $27850. Mileage 33300 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-11,summary_agent,facebook/bart-large-cnn,0.6,80,"tesla, ioniq 5, colorado, 28500, low",Used 2023 Tesla Ioniq 5 available in Colorado. Asking price $28500. Mileage 35000 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-12,summary_agent,facebook/bart-large-cnn,0.6,80,"rivian, ev6, florida, 29150, fresh",Used 2024 Rivian EV6 available in Florida. Asking price $29150. Mileage 36700 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-13,summary_agent,facebook/bart-large-cnn,0.6,80,"chevrolet, model 3, california, 29800, clean",Used 2019 Chevrolet Model 3 available in California. Asking price $29800. Mileage 38400 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-14,summary_agent,facebook/bart-large-cnn,0.6,80,"hyundai, model y, texas, 30450, minor",Used 2020 Hyundai Model Y available in Texas. Asking price $30450. Mileage 40100 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-15,summary_agent,facebook/bart-large-cnn,0.6,80,"kia, r1t, nevada, 31100, one-owner",Used 2021 Kia R1T available in Nevada. Asking price $31100. Mileage 41800 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-16,summary_agent,facebook/bart-large-cnn,0.6,80,"tesla, bolt euv, arizona, 31750, dealer",Used 2022 Tesla Bolt EUV available in Arizona. Asking price $31750. Mileage 43500 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-17,summary_agent,facebook/bart-large-cnn,0.6,80,"rivian, ioniq 5, colorado, 32400, low",Used 2023 Rivian Ioniq 5 available in Colorado. Asking price $32400. Mileage 45200 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-18,summary_agent,facebook/bart-large-cnn,0.6,80,"chevrolet, ev6, florida, 33050, fresh",Used 2024 Chevrolet EV6 available in Florida. Asking price $33050. Mileage 46900 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-19,summary_agent,facebook/bart-large-cnn,0.6,80,"hyundai, model 3, california, 33700, clean",Used 2019 Hyundai Model 3 available in California. Asking price $33700. Mileage 48600 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-20,summary_agent,facebook/bart-large-cnn,0.6,80,"kia, model y, texas, 34350, minor",Used 2020 Kia Model Y available in Texas. Asking price $34350. Mileage 50300 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-21,summary_agent,facebook/bart-large-cnn,0.6,80,"tesla, r1t, nevada, 35000, one-owner",Used 2021 Tesla R1T available in Nevada. Asking price $35000. Mileage 52000 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-22,summary_agent,facebook/bart-large-cnn,0.6,80,"rivian, bolt euv, arizona, 35650, dealer",Used 2022 Rivian Bolt EUV available in Arizona. Asking price $35650. Mileage 53700 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-23,summary_agent,facebook/bart-large-cnn,0.6,80,"chevrolet, ioniq 5, colorado, 36300, low",Used 2023 Chevrolet Ioniq 5 available in Colorado. Asking price $36300. Mileage 55400 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-24,summary_agent,facebook/bart-large-cnn,0.6,80,"hyundai, ev6, florida, 36950, fresh",Used 2024 Hyundai EV6 available in Florida. Asking price $36950. Mileage 57100 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-25,summary_agent,facebook/bart-large-cnn,0.6,80,"kia, model 3, california, 37600, clean",Used 2019 Kia Model 3 available in California. Asking price $37600. Mileage 58800 miles. Vehicle notes: clean title. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-26,summary_agent,facebook/bart-large-cnn,0.6,80,"tesla, model y, texas, 38250, minor",Used 2020 Tesla Model Y available in Texas. Asking price $38250. Mileage 60500 miles. Vehicle notes: minor wheel scuff. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-27,summary_agent,facebook/bart-large-cnn,0.6,80,"rivian, r1t, nevada, 38900, one-owner",Used 2021 Rivian R1T available in Nevada. Asking price $38900. Mileage 62200 miles. Vehicle notes: one-owner. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-28,summary_agent,facebook/bart-large-cnn,0.6,80,"chevrolet, bolt euv, arizona, 39550, dealer",Used 2022 Chevrolet Bolt EUV available in Arizona. Asking price $39550. Mileage 63900 miles. Vehicle notes: dealer serviced. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-29,summary_agent,facebook/bart-large-cnn,0.6,80,"hyundai, ioniq 5, colorado, 40200, low",Used 2023 Hyundai Ioniq 5 available in Colorado. Asking price $40200. Mileage 65600 miles. Vehicle notes: low battery degradation. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+summary-30,summary_agent,facebook/bart-large-cnn,0.6,80,"kia, ev6, florida, 40850, fresh",Used 2024 Kia EV6 available in Florida. Asking price $40850. Mileage 67300 miles. Vehicle notes: fresh tires. Includes charging cable and recent inspection.,0.952,0.678,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.0,200,62,63,0.96,0.739,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.0,200,68,69,0.96,0.739,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.0,200,71,72,0.96,0.739,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.0,200,74,75,0.96,0.739,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.0,200,77,78,0.96,0.739,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.0,200,81,82,0.96,0.739,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.0,200,84,85,0.96,0.739,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.0,200,88,89,0.96,0.739,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.0,200,91,92,0.96,0.739,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.0,200,94,95,0.96,0.739,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.0,200,62,63,0.96,0.739,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.0,200,68,69,0.96,0.739,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.0,200,71,72,0.96,0.739,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.0,200,74,75,0.96,0.739,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.0,200,77,78,0.96,0.739,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.0,200,81,82,0.96,0.739,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.0,200,84,85,0.96,0.739,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.0,200,88,89,0.96,0.739,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.0,200,91,92,0.96,0.739,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.0,200,94,95,0.96,0.739,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.0,200,62,63,0.96,0.739,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.0,200,68,69,0.96,0.739,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.0,200,71,72,0.96,0.739,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.0,200,74,75,0.96,0.739,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.0,200,77,78,0.96,0.739,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.0,200,81,82,0.96,0.739,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.0,200,84,85,0.96,0.739,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.0,200,88,89,0.96,0.739,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.0,200,91,92,0.96,0.739,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.0,200,94,95,0.96,0.739,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.0,300,62,66,0.84,0.772,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.0,300,68,72,0.84,0.772,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.0,300,71,75,0.84,0.772,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.0,300,74,78,0.84,0.772,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.0,300,77,81,0.84,0.772,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.0,300,81,85,0.84,0.772,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.0,300,84,88,0.84,0.772,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.0,300,88,92,0.84,0.772,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.0,300,91,95,0.84,0.772,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.0,300,94,98,0.84,0.772,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.0,300,62,66,0.84,0.772,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.0,300,68,72,0.84,0.772,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.0,300,71,75,0.84,0.772,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.0,300,74,78,0.84,0.772,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.0,300,77,81,0.84,0.772,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.0,300,81,85,0.84,0.772,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.0,300,84,88,0.84,0.772,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.0,300,88,92,0.84,0.772,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.0,300,91,95,0.84,0.772,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.0,300,94,98,0.84,0.772,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.0,300,62,66,0.84,0.772,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.0,300,68,72,0.84,0.772,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.0,300,71,75,0.84,0.772,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.0,300,74,78,0.84,0.772,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.0,300,77,81,0.84,0.772,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.0,300,81,85,0.84,0.772,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.0,300,84,88,0.84,0.772,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.0,300,88,92,0.84,0.772,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.0,300,91,95,0.84,0.772,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.0,300,94,98,0.84,0.772,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.2,200,62,60,0.92,0.787,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.2,200,68,66,0.92,0.787,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.2,200,71,69,0.92,0.787,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.2,200,74,72,0.92,0.787,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.2,200,77,75,0.92,0.787,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.2,200,81,79,0.92,0.787,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.2,200,84,82,0.92,0.787,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.2,200,88,86,0.92,0.787,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.2,200,91,89,0.92,0.787,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.2,200,94,92,0.92,0.787,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.2,200,62,60,0.92,0.787,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.2,200,68,66,0.92,0.787,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.2,200,71,69,0.92,0.787,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.2,200,74,72,0.92,0.787,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.2,200,77,75,0.92,0.787,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.2,200,81,79,0.92,0.787,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.2,200,84,82,0.92,0.787,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.2,200,88,86,0.92,0.787,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.2,200,91,89,0.92,0.787,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.2,200,94,92,0.92,0.787,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.2,200,62,60,0.92,0.787,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.2,200,68,66,0.92,0.787,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.2,200,71,69,0.92,0.787,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.2,200,74,72,0.92,0.787,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.2,200,77,75,0.92,0.787,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.2,200,81,79,0.92,0.787,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.2,200,84,82,0.92,0.787,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.2,200,88,86,0.92,0.787,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.2,200,91,89,0.92,0.787,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.2,200,94,92,0.92,0.787,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.2,300,62,62,1.0,0.82,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.2,300,68,68,1.0,0.82,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.2,300,71,71,1.0,0.82,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.2,300,74,74,1.0,0.82,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.2,300,77,77,1.0,0.82,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.2,300,81,81,1.0,0.82,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.2,300,84,84,1.0,0.82,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.2,300,88,88,1.0,0.82,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.2,300,91,91,1.0,0.82,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.2,300,94,94,1.0,0.82,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.2,300,62,62,1.0,0.82,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.2,300,68,68,1.0,0.82,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.2,300,71,71,1.0,0.82,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.2,300,74,74,1.0,0.82,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.2,300,77,77,1.0,0.82,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.2,300,81,81,1.0,0.82,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.2,300,84,84,1.0,0.82,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.2,300,88,88,1.0,0.82,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.2,300,91,91,1.0,0.82,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.2,300,94,94,1.0,0.82,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.2,300,62,62,1.0,0.82,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.2,300,68,68,1.0,0.82,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.2,300,71,71,1.0,0.82,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.2,300,74,74,1.0,0.82,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.2,300,77,77,1.0,0.82,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.2,300,81,81,1.0,0.82,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.2,300,84,84,1.0,0.82,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.2,300,88,88,1.0,0.82,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.2,300,91,91,1.0,0.82,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.2,300,94,94,1.0,0.82,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.4,200,62,56,0.76,0.739,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.4,200,68,62,0.76,0.739,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.4,200,71,65,0.76,0.739,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.4,200,74,68,0.76,0.739,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.4,200,77,71,0.76,0.739,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.4,200,81,75,0.76,0.739,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.4,200,84,78,0.76,0.739,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.4,200,88,82,0.76,0.739,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.4,200,91,85,0.76,0.739,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.4,200,94,88,0.76,0.739,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.4,200,62,56,0.76,0.739,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.4,200,68,62,0.76,0.739,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.4,200,71,65,0.76,0.739,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.4,200,74,68,0.76,0.739,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.4,200,77,71,0.76,0.739,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.4,200,81,75,0.76,0.739,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.4,200,84,78,0.76,0.739,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.4,200,88,82,0.76,0.739,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.4,200,91,85,0.76,0.739,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.4,200,94,88,0.76,0.739,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.4,200,62,56,0.76,0.739,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.4,200,68,62,0.76,0.739,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.4,200,71,65,0.76,0.739,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.4,200,74,68,0.76,0.739,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.4,200,77,71,0.76,0.739,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.4,200,81,75,0.76,0.739,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.4,200,84,78,0.76,0.739,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.4,200,88,82,0.76,0.739,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.4,200,91,85,0.76,0.739,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.4,200,94,88,0.76,0.739,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.4,300,62,58,0.84,0.772,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.4,300,68,64,0.84,0.772,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.4,300,71,67,0.84,0.772,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.4,300,74,70,0.84,0.772,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.4,300,77,73,0.84,0.772,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.4,300,81,77,0.84,0.772,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.4,300,84,80,0.84,0.772,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.4,300,88,84,0.84,0.772,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.4,300,91,87,0.84,0.772,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.4,300,94,90,0.84,0.772,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.4,300,62,58,0.84,0.772,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.4,300,68,64,0.84,0.772,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.4,300,71,67,0.84,0.772,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.4,300,74,70,0.84,0.772,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.4,300,77,73,0.84,0.772,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.4,300,81,77,0.84,0.772,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.4,300,84,80,0.84,0.772,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.4,300,88,84,0.84,0.772,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.4,300,91,87,0.84,0.772,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.4,300,94,90,0.84,0.772,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.4,300,62,58,0.84,0.772,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.4,300,68,64,0.84,0.772,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.4,300,71,67,0.84,0.772,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.4,300,74,70,0.84,0.772,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.4,300,77,73,0.84,0.772,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.4,300,81,77,0.84,0.772,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.4,300,84,80,0.84,0.772,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.4,300,88,84,0.84,0.772,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.4,300,91,87,0.84,0.772,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.4,300,94,90,0.84,0.772,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.6,200,62,52,0.6,0.691,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.6,200,68,58,0.6,0.691,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.6,200,71,61,0.6,0.691,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.6,200,74,64,0.6,0.691,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.6,200,77,67,0.6,0.691,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.6,200,81,71,0.6,0.691,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.6,200,84,74,0.6,0.691,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.6,200,88,78,0.6,0.691,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.6,200,91,81,0.6,0.691,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.6,200,94,84,0.6,0.691,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.6,200,62,52,0.6,0.691,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.6,200,68,58,0.6,0.691,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.6,200,71,61,0.6,0.691,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.6,200,74,64,0.6,0.691,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.6,200,77,67,0.6,0.691,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.6,200,81,71,0.6,0.691,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.6,200,84,74,0.6,0.691,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.6,200,88,78,0.6,0.691,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.6,200,91,81,0.6,0.691,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.6,200,94,84,0.6,0.691,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.6,200,62,52,0.6,0.691,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.6,200,68,58,0.6,0.691,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.6,200,71,61,0.6,0.691,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.6,200,74,64,0.6,0.691,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.6,200,77,67,0.6,0.691,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.6,200,81,71,0.6,0.691,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.6,200,84,74,0.6,0.691,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.6,200,88,78,0.6,0.691,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.6,200,91,81,0.6,0.691,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.6,200,94,84,0.6,0.691,proxy,False
+vision-01,vision_agent,claude-sonnet-4-6,0.6,300,62,55,0.72,0.724,proxy,False
+vision-02,vision_agent,claude-sonnet-4-6,0.6,300,68,61,0.72,0.724,proxy,False
+vision-03,vision_agent,claude-sonnet-4-6,0.6,300,71,64,0.72,0.724,proxy,False
+vision-04,vision_agent,claude-sonnet-4-6,0.6,300,74,67,0.72,0.724,proxy,False
+vision-05,vision_agent,claude-sonnet-4-6,0.6,300,77,70,0.72,0.724,proxy,False
+vision-06,vision_agent,claude-sonnet-4-6,0.6,300,81,74,0.72,0.724,proxy,False
+vision-07,vision_agent,claude-sonnet-4-6,0.6,300,84,77,0.72,0.724,proxy,False
+vision-08,vision_agent,claude-sonnet-4-6,0.6,300,88,81,0.72,0.724,proxy,False
+vision-09,vision_agent,claude-sonnet-4-6,0.6,300,91,84,0.72,0.724,proxy,False
+vision-10,vision_agent,claude-sonnet-4-6,0.6,300,94,87,0.72,0.724,proxy,False
+vision-11,vision_agent,claude-sonnet-4-6,0.6,300,62,55,0.72,0.724,proxy,False
+vision-12,vision_agent,claude-sonnet-4-6,0.6,300,68,61,0.72,0.724,proxy,False
+vision-13,vision_agent,claude-sonnet-4-6,0.6,300,71,64,0.72,0.724,proxy,False
+vision-14,vision_agent,claude-sonnet-4-6,0.6,300,74,67,0.72,0.724,proxy,False
+vision-15,vision_agent,claude-sonnet-4-6,0.6,300,77,70,0.72,0.724,proxy,False
+vision-16,vision_agent,claude-sonnet-4-6,0.6,300,81,74,0.72,0.724,proxy,False
+vision-17,vision_agent,claude-sonnet-4-6,0.6,300,84,77,0.72,0.724,proxy,False
+vision-18,vision_agent,claude-sonnet-4-6,0.6,300,88,81,0.72,0.724,proxy,False
+vision-19,vision_agent,claude-sonnet-4-6,0.6,300,91,84,0.72,0.724,proxy,False
+vision-20,vision_agent,claude-sonnet-4-6,0.6,300,94,87,0.72,0.724,proxy,False
+vision-21,vision_agent,claude-sonnet-4-6,0.6,300,62,55,0.72,0.724,proxy,False
+vision-22,vision_agent,claude-sonnet-4-6,0.6,300,68,61,0.72,0.724,proxy,False
+vision-23,vision_agent,claude-sonnet-4-6,0.6,300,71,64,0.72,0.724,proxy,False
+vision-24,vision_agent,claude-sonnet-4-6,0.6,300,74,67,0.72,0.724,proxy,False
+vision-25,vision_agent,claude-sonnet-4-6,0.6,300,77,70,0.72,0.724,proxy,False
+vision-26,vision_agent,claude-sonnet-4-6,0.6,300,81,74,0.72,0.724,proxy,False
+vision-27,vision_agent,claude-sonnet-4-6,0.6,300,84,77,0.72,0.724,proxy,False
+vision-28,vision_agent,claude-sonnet-4-6,0.6,300,88,81,0.72,0.724,proxy,False
+vision-29,vision_agent,claude-sonnet-4-6,0.6,300,91,84,0.72,0.724,proxy,False
+vision-30,vision_agent,claude-sonnet-4-6,0.6,300,94,87,0.72,0.724,proxy,False

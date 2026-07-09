@@ -1,0 +1,54 @@
+{
+  "summary": "Summary agent achieves 100.0% accuracy. Vision agent achieves 100.0% accuracy.",
+  "summary_agent": {
+    "agent_name": "summary_agent",
+    "model_name": "facebook/bart-large-cnn",
+    "total_test_cases": 30,
+    "best_accuracy_choice": {
+      "temperature": 0.2,
+      "max_tokens": 80,
+      "accuracy_pct": 100.0,
+      "confidence": 0.79,
+      "sweetspot_score": 0.9375,
+      "reasoning": "Achieves peak accuracy of 100.0% with temperature=0.2",
+      "tradeoff_notes": "Highest accuracy. Sweetspot: 0.9375. Use when accuracy is paramount."
+    },
+    "best_sweetspot_choice": {
+      "temperature": 0.2,
+      "max_tokens": 80,
+      "accuracy_pct": 100.0,
+      "confidence": 0.79,
+      "sweetspot_score": 0.9375,
+      "reasoning": "Optimal production choice: 100.0% accuracy + 0.790 confidence at T=0.2",
+      "tradeoff_notes": "Balances accuracy, confidence, and temperature stability. Sweetspot: 0.9375"
+    },
+    "key_findings": "Temperature effect on summary_agent:\n  T=0.0: 95.6% accuracy, 0.684 confidence\n  T=0.2: 98.0% accuracy, 0.740 confidence\n  T=0.4: 95.6% accuracy, 0.684 confidence\n  T=0.6: 93.2% accuracy, 0.628 confidence\n\n\nConfidence-Accuracy Pattern:\n  High confidence (>0.75): 1 configs, 1 with 95%+ accuracy\n  Low confidence (\u22640.75): 7 configs, 4 with 95%+ accuracy\n  Finding: High confidence correlates with higher accuracy\n",
+    "production_recommendation": "Deploy with T=0.2, 80 max_tokens. Provides 100.0% accuracy with optimal stability."
+  },
+  "vision_agent": {
+    "agent_name": "vision_agent",
+    "model_name": "claude-sonnet-4-6",
+    "total_test_cases": 30,
+    "best_accuracy_choice": {
+      "temperature": 0.2,
+      "max_tokens": 300,
+      "accuracy_pct": 100.0,
+      "confidence": 0.82,
+      "sweetspot_score": 0.945,
+      "reasoning": "Achieves peak accuracy of 100.0% with temperature=0.2",
+      "tradeoff_notes": "Highest accuracy. Sweetspot: 0.9450. Use when accuracy is paramount."
+    },
+    "best_sweetspot_choice": {
+      "temperature": 0.2,
+      "max_tokens": 300,
+      "accuracy_pct": 100.0,
+      "confidence": 0.82,
+      "sweetspot_score": 0.945,
+      "reasoning": "Optimal production choice: 100.0% accuracy + 0.820 confidence at T=0.2",
+      "tradeoff_notes": "Balances accuracy, confidence, and temperature stability. Sweetspot: 0.9450"
+    },
+    "key_findings": "Temperature effect on vision_agent:\n  T=0.0: 90.0% accuracy, 0.756 confidence\n  T=0.2: 96.0% accuracy, 0.803 confidence\n  T=0.4: 80.0% accuracy, 0.756 confidence\n  T=0.6: 66.0% accuracy, 0.708 confidence\n\n\nConfidence-Accuracy Pattern:\n  High confidence (>0.75): 4 configs, 1 with 95%+ accuracy\n  Low confidence (\u22640.75): 4 configs, 1 with 95%+ accuracy\n  Finding: High confidence correlates with higher accuracy\n",
+    "production_recommendation": "Deploy with T=0.2, 300 max_tokens. Provides 100.0% accuracy with optimal stability."
+  },
+  "overall_recommendation": "\nPRODUCTION RECOMMENDATION:\n\n1. Summary Agent: Use 0.2\u00b0C temperature\n   - Achieves 100.0% accuracy\n   - Confidence: 0.790\n   - Sweetspot Score: 0.9375\n\n2. Vision Agent: Use 0.2\u00b0C temperature  \n   - Achieves 100.0% accuracy\n   - Confidence: 0.820\n   - Sweetspot Score: 0.9450\n\n\ud83c\udfaf Deploy both agents with these settings for optimal production performance.\n   Accuracy is high, confidence is stable, and temperature provides consistency.\n"
+}

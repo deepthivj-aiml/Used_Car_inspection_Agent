@@ -1,0 +1,12 @@
+{
+  "name": "vericheck_daily",
+  "schedule": "0 6 * * *",
+  "tasks": [
+    {"task_key": "ingest", "notebook": "01_ingest.py"},
+    {"task_key": "quality", "notebook": "02_quality.py"},
+    {"task_key": "vision_batch", "notebook": "05_vision_batch.py"},
+    {"task_key": "features", "notebook": "03_features.py"},
+    {"task_key": "train", "notebook": "04_train_xgboost.py"},
+    {"task_key": "serve", "notebook": "06_serve.py"}
+  ]
+}
