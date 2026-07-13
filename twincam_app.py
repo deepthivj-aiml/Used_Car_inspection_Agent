@@ -21,7 +21,8 @@ st.set_page_config(
 
 # Define file paths to use local or relative workspace files
 PROJECT_ROOT = Path(__file__).parent.absolute()
-MODEL_PATH = PROJECT_ROOT / "digital_twin_refiner.pt"
+NOTEBOOK_DIR = PROJECT_ROOT.parent
+MODEL_PATH = NOTEBOOK_DIR / "digital_twin_refiner.pt"
 TEMP_DIR = PROJECT_ROOT / "temp_outputs"
 os.makedirs(TEMP_DIR, exist_ok=True)
 
@@ -379,10 +380,10 @@ with tab2:
             st.info("Input video successfully parsed.")
         else:
             # Re-download / check for existing validation files from COCO or use standard test video
-            input_path = "your_test_video.mp4"
+            input_path = os.path.join(NOTEBOOK_DIR, "your_test_video.mp4")
             if not os.path.exists(input_path):
                 # Fallback to creating a fake motion trajectory if no video exists
-                st.warning("Demo video 'your_test_video.mp4' not found locally. Generating a synthetic motion trajectory...")
+                st.warning(f"Demo video 'your_test_video.mp4' not found at {input_path}. Generating a synthetic motion trajectory...")
                 w_s, h_s = 640, 480
                 input_path = os.path.join(TEMP_DIR, "synthetic_trajectory.mp4")
                 fourcc_syn = cv2.VideoWriter_fourcc(*'mp4v')
