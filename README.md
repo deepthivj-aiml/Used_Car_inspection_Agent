@@ -14,9 +14,11 @@ VeriCheck is a used EV intelligence platform that combines scraping, vision-styl
 
 1. Install dependencies:
    `py -3 -m pip install -r requirements.txt`
-2. Run the dashboard:
+2. Run the Used Car Inspection dashboard:
    `py -3 -m streamlit run dashboard/streamlit_app.py`
-3. Run the unit tests:
+3. Run the TwinCam Face & Body Digital Twin Avatar web app:
+   `py -3 -m streamlit run twincam_app.py` (or double-click `run_twincam.bat`)
+4. Run the unit tests:
    `py -3 -m unittest discover -s tests -v`
 
 ## Notes
